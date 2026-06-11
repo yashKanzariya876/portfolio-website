@@ -279,32 +279,140 @@ nav a{
 }
 
 
-@media screen and (max-width:1200px) {
+/* 
+   Tablet View
+*/
+@media screen and (max-width:1200px){
+
     .main-container{
         grid-template-columns: 1fr;
         padding: 20px;
+        gap: 20px;
     }
 
     .sidebar{
         position: static;
         height: auto;
+        width: 100%;
+    }
+
+    .main-content{
+        width: 100%;
     }
 }
 
-@media screen and (max-width:750px) {
+/* 
+   Mobile View
+ */
+@media screen and (max-width:768px){
+
+    .main-container{
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .sidebar,
+    .main-content{
+        padding: 20px;
+    }
+
+    .profile img{
+        width: 100px;
+        height: 100px;
+    }
+
+    .profile h2{
+        font-size: 1.3rem;
+    }
+
+    nav{
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a{
+        font-size: 0.9rem;
+    }
+
+    .grid-container{
+        grid-template-columns: repeat(auto-fit,minmax(120px,1fr));
+        gap: 15px;
+    }
+
+    .project-container{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project img{
+        width: 100%;
+        height: auto;
+    }
+
+    .hading{
+        font-size: 1.3rem;
+    }
+
+    .degree{
+        font-size: 1rem;
+    }
+}
+
+/*
+   Small Mobile View
+ */
+@media screen and (max-width:480px){
+
+    .sidebar,
+    .main-content{
+        padding: 15px;
+    }
+
+    .profile img{
+        width: 80px;
+        height: 80px;
+    }
+
+    .profile h2{
+        font-size: 1.1rem;
+    }
+
+    .profile p{
+        font-size: 0.65rem;
+    }
+
+    nav{
+        gap: 10px;
+    }
+
+    nav a{
+        font-size: 0.8rem;
+    }
+
+    .hading{
+        font-size: 1.1rem;
+    }
+
+    .content,
+    .work,
+    .college{
+        font-size: 0.9rem;
+    }
+
+    .grid-container{
+        grid-template-columns: repeat(2,1fr);
+    }
+
     .project-container{
         grid-template-columns: 1fr;
     }
 
-    #navigation nav {
-        /* Adjust nav for smaller screens */
-        justify-content: center;
-        flex-wrap: wrap;
+    .card h3{
+        font-size: 1rem;
     }
 
-    .sidebar{
-        display: flex;
-        justify-content: center;
-        gap: 40px;
+    .card p{
+        font-size: 0.9rem;
     }
 }
